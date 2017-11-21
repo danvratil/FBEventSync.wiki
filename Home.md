@@ -1,3 +1,5 @@
+# Event Sync for Facebook
+
 [Get the App from Google Play Store!](https://play.google.com/store/apps/details?id=cz.dvratil.fbeventsync)
 
 Event Sync for Facebook is a free open-source app that will sync your Facebook events to your Android calendar. It will create four new calendars:
