@@ -9,5 +9,7 @@ Event Sync for Facebook is a free open-source app that will sync your Facebook e
 You can configure reminders for events in each of those calendars independently. You can also configure how often the events should be synced.
 
 Report problems: [https://github.com/danvratil/FBEventSync/issues](https://github.com/danvratil/FBEventSync/issues)
+
 Privacy policy: [https://github.com/danvratil/FBEventSync/wiki/Privacy-Policy](https://github.com/danvratil/FBEventSync/wiki/Privacy-Policy)
+
 Source code: [https://github.com/danvratil/FBEventSync/](https://github.com/danvratil/FBEventSync/)
