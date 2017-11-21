@@ -1,0 +1,13 @@
+[Get the App from Google Play Store!](https://play.google.com/store/apps/details?id=cz.dvratil.fbeventsync)
+
+Event Sync for Facebook is a free open-source app that will sync your Facebook events to your Android calendar. It will create four new calendars:
+* Events I'm Attending - for events that you marked yourself that you are 'Going' on Facebook
+* Events I May Be Attending - for events that you marked yourself as 'Maybe' on Facebook
+* Events I Have Not Responded To - for events that you were invited to but did not respond yet
+* Events I Declined - for events that you marked yourself as 'Not Going' on Facebook
+
+You can configure reminders for events in each of those calendars independently. You can also configure how often the events should be synced.
+
+Report problems: [https://github.com/danvratil/FBEventSync/issues](https://github.com/danvratil/FBEventSync/issues)
+Privacy policy: [https://github.com/danvratil/FBEventSync/wiki/Privacy-Policy](https://github.com/danvratil/FBEventSync/wiki/Privacy-Policy)
+Source code: [https://github.com/danvratil/FBEventSync/](https://github.com/danvratil/FBEventSync/)
