@@ -8,9 +8,9 @@ I'll make sure that the translations are merged into the repo here before next r
 
 We do it the _GitHub-style_: fork this repository, do the changes and send a pull request.
 
-There are no guidelines regarding coding style etc. I'm a C++ programmer and I have no clue what the Java rules are. Just do your best, I'm sure it will be OK.
+There are no guidelines regarding coding style etc. I'm a C++ programmer and I have no clue what the ~Java~Kotlin rules are. Just do your best, I'm sure it will be OK.
 
-If you *do* know what the Java rules are, I'll be happy to receive some guidance :)
+If you *do* know what the ~Java~Kotlin rules are, I'll be happy to receive some guidance :)
 
 ## Questions?
 
