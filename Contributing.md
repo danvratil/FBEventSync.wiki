@@ -1,6 +1,6 @@
 ## Translations
 
-Would you like to have the app translated into your language? You can help to make that happen! No programming skills are needed. Just head over to https://hosted.weblate.org/projects/event-sync-facebook/, register and start contributing translations online! It's super easy :)
+Would you like to have the app translated into your language? You can help to make that happen! No programming skills are needed, just head over to https://hosted.weblate.org/projects/event-sync-facebook/, register and start contributing translations online! It's super easy :)
 
 I'll make sure that the translations are merged into the repo here before next release.
 
